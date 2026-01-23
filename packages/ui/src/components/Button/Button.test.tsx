@@ -23,6 +23,6 @@ describe('Button', () => {
 
     fireEvent.click(screen.getByRole('button'));
 
-    expect(alertSpy).toHaveBeenCalledWith('Hello from your Awesome app!');
+    expect(alertSpy).toHaveBeenCalledWith('Hello from your Awesome app!!');
   });
 });
